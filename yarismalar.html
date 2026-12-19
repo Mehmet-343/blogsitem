@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080a12">
+  <meta name="description" content="Süha Akyel'in gezi anıları, TEKNOFEST ve Codenight deneyimleri.">
+
+  <title>Yarışmalar | Süha Akyel</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="site-noise" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Ana menü">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">S</span>
+        <span>SÜHA<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <div class="nav-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="akademik.html">Akademik</a>
+        <a href="yeteneklerim.html">Yetenekler</a>
+        <a href="projelerim.html">Projeler</a>
+        <a class="active" href="yarismalar.html">Yarışmalar</a>
+        <a class="nav-contact" href="iletisim.html">
+          İletişim <i data-lucide="arrow-up-right"></i>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ANA İÇERİK -->
+  <main class="subpage container">
+
+    <section class="trip-hero reveal">
+      <p class="section-kicker">SÜHA AKYEL / YARIŞMALAR</p>
+
+      <h1>
+        Hayat yarış değil,<br>
+        <span class="gradient-text">yolculuk.</span>
+      </h1>
+
+      <p class="page-lead">
+        Katıldığım yarışmalar, keşfettiğim şehirler ve unutulmaz
+        deneyimlerim... Bu sayfada yolculuklarımdan kareleri ve
+        benim için anlam taşıyan anıları bir araya getiriyorum.
+      </p>
+
+      <a href="#geziler" class="button button-primary">
+        Yarışmaları keşfet
+        <i data-lucide="arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- YARIŞMA KARTLARI -->
+    <section class="trip-section reveal" id="geziler">
+
+      <div class="trip-section-heading">
+        <div>
+          <p class="section-kicker">YARIŞ DEFTERİM</p>
+          <h2>Keşiflerimden <span class="gradient-text">seçmeler.</span></h2>
+        </div>
+
+        <p class="trip-heading-note">
+          Her yarışmanın ayrı bir hikâyesi var.
+        </p>
+      </div>
+
+      <div class="trip-grid">
+        <!-- TEKNOFEST -->
+        <a href="teknofest2025.html" class="trip-card">
+          <div class="trip-image">
+            <img
+              src="teknofest.jpg"
+              alt="TEKNOFEST 2025 gezim"
+              loading="lazy"
+            >
+            <span class="trip-image-tag">
+              <i data-lucide="cpu"></i>
+              TEKNOLOJİ
+            </span>
+          </div>
+
+          <div class="trip-content">
+            <span class="trip-overline">01 / ETKİNLİK</span>
+
+            <h3>TEKNOFEST 2025</h3>
+
+            <p>
+              Teknoloji, mühendislik ve yenilikçi projelerle
+              dolu etkinlik deneyimim.
+            </p>
+
+            <span class="trip-link">
+              Deneyimi keşfet
+              <i data-lucide="arrow-up-right"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- CODENIGHT V2.0 -->
+        <a href="codenight2026.html" class="trip-card">
+          <div class="trip-image">
+            <img
+              src="codenight2026.jpeg"
+              alt="Codenight V2.0 Bitlis Hackathonu"
+              loading="lazy"
+            >
+            <span class="trip-image-tag">
+              <i data-lucide="terminal"></i>
+              HACKATHON
+            </span>
+          </div>
+
+          <div class="trip-content">
+            <span class="trip-overline">02 / HACKATHON</span>
+
+            <h3>Codenight V2.0</h3>
+
+            <p>
+              Bitlis’in zorlu kış koşulları için 3 modül ve gizli görevlerle
+              dolu 17 saatlik yazılım maratonu deneyimim.
+            </p>
+
+            <span class="trip-link">
+              Deneyimi keşfet
+              <i data-lucide="arrow-up-right"></i>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ALT MESAJ -->
+    <section class="trip-quote reveal">
+      <div class="trip-quote-icon">
+        <i data-lucide="compass"></i>
+      </div>
+
+      <div>
+        <p class="section-kicker">YOLCULUĞA DEVAM</p>
+        <h2>
+          Daha keşfedilecek çok yer,<br>
+          <span class="gradient-text">anlatılacak çok hikâye var.</span>
+        </h2>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <a class="brand" href="index.html">
+        <span class="brand-mark">S</span>
+        <span>SÜHA<span class="brand-dot">.</span></span>
+      </a>
+
+      <p>Merakla öğren, emekle geliştir.</p>
+
+      <small>© <span data-year></span> Süha Akyel</small>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b74bcb81888343929cc3722ce3587498"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
